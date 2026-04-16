@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body class="center">
+
+    <div class="container">
+        <h2>Signup</h2>
+
+        <input type="email" id="signupEmail" placeholder="Email">
+        <!-- <input type="password" id="signupPassword" placeholder="Password"> -->
+        <div class="password-box">
+            <input type="password" id="signupPassword" placeholder="Password">
+            <span onclick="togglePassword()" class="toggle-eye">👁️</span>
+        </div>
+        <button onclick="signup()">Signup</button>
+        <small class="link-text">
+            Already have an account?  
+            <a href="login.html">   Login</a>
+        </small>
+    </div>
+
+    <script src="../js/signup.js"></script>
+    <script src="../js/toast.js"></script>
+
+</body>
+
+</html>
