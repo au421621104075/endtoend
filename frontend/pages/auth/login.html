@@ -1,28 +1,62 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <link rel="stylesheet" href="../../css/style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - April26</title>
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/auth.css" />
 </head>
 
-<body class="center">
+<body class="auth-body">
 
-    <div class="container">
-        <h2>Login</h2>
+    <div class="auth-wrapper fade-in-up">
+        <div class="auth-left">
+            <h1>April26</h1>
+            <p>Login to manage your account and dashboard.</p>
+        </div>
 
-        <input type="email" id="loginEmail" placeholder="Email">
-        <input type="password" id="loginPassword" placeholder="Password">
-        
-        <button onclick="login()">Login</button>
-        <small class="link-text">
-            Already have an account?
-            <a href="signup.html">Signup</a>
-        </small>
+        <div class="auth-card">
+            <h2>Login</h2>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email" />
+                    <small class="error-text" id="loginEmailError"></small>
+                </div>
+
+                <div class="input-group password-wrap">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter password" />
+                    <button type="button" class="toggle-password" data-target="loginPassword">Show</button>
+                    <small class="error-text" id="loginPasswordError"></small>
+                </div>
+            <div class="justify-between">
+                <!-- Group these two so they stay together on the left -->
+                <div class="remember-me">
+                    <input type="checkbox" id="Remember" name="Remember">
+                    <label for="Remember"> Remember me?</label>
+                </div>
+            
+                <a href="forgot-password.html">Forgot password</a>
+            </div>
+
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+
+            <small class="bottom-link">
+                New user?&nbsp
+                <a href="./signup.html">Signup</a>
+            </small>
+        </div>
     </div>
 
-    <script src="../js/login.js"></script>
-    <script src="../js/toast.js"></script>
+    <div id="toastContainer"></div>
 
+    <script src="../../js/main.js"></script>
+    <script src="../../js/auth.js"></script>
 </body>
 
 </html>
