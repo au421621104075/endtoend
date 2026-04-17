@@ -1,0 +1,126 @@
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background:
+        linear-gradient(rgba(79, 70, 229, 0.08), rgba(79, 70, 229, 0.08)),
+        #f4f7fb;
+}
+
+.auth-wrapper {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease;
+}
+
+.auth-wrapper:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.auth-left {
+    background-image: url('../assets/images/signup.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+
+    color: var(--white);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    
+}
+
+.auth-left h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.auth-left p {
+    font-size: 14px;
+    line-height: 0.5;
+    opacity: 0.95;
+}
+
+.auth-card {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-card h2 {
+    font-size: 32px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.bottom-link {
+    margin-top: 18px;
+    text-align: center;
+    color: var(--muted);
+}
+
+a {
+    text-decoration: none;
+    color:blue;
+    font-size:15px;
+}
+a:hover{
+    text-decoration: underline;
+}
+
+.check-group{
+    padding-bottom: 20px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+.check-group a{
+    padding-bottom: 20px;
+    font-size: 13px;
+}
+
+
+.justify-between {
+        padding-bottom: 20px;
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+
+    
+}
+
+
+@media (max-width: 900px) {
+    .auth-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-left {
+        padding: 32px;
+        min-height: 220px;
+    }
+
+    .auth-card {
+        padding: 30px 22px;
+    }
+
+    .auth-left h1 {
+        font-size: 34px;
+    }
+}
